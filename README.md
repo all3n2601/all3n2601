@@ -18,7 +18,7 @@ I'm a **data engineer and M.S. Computer Science student at Northeastern Universi
 
 Most recently, I worked on AI and data platforms at **SharkNinja**, where I developed Snowflake/dbt models for consumer analytics and worked with enterprise and vendor datasets from **Oracle, Palantir, Kyra, MyTake, and Meltwater**. I also built a Snowflake Cortex thematic-analysis pipeline operating across **256M rows** and caught a deduplication defect that was silently dropping records.
 
-I'm especially interested in **data engineering, analytics engineering, data quality, and AI-adjacent data platforms**. I am currently seeking **Fall 2026 co-op opportunities and Summer 2027 internships**.
+I'm especially interested in **data engineering, analytics engineering, data quality, and AI-adjacent data platforms**. I'm currently seeking **full-time new-grad Data Engineer roles starting Summer 2027**.
 
 ### What I work on
 
@@ -118,7 +118,7 @@ I'm also developing a research project on **contract testing for non-determinist
 
 ## Let's Connect
 
-I'm open to conversations about **data engineering and analytics engineering opportunities**, data-platform projects, and research on reliable LLM-powered pipelines.
+I'm open to conversations about **full-time data engineering and analytics engineering roles starting Summer 2027**, data-platform projects, and research on reliable LLM-powered pipelines.
 
 <p align="center">
   <a href="mailto:mariaantonyalphons.a@northeastern.edu"><strong>mariaantonyalphons.a@northeastern.edu</strong></a>
