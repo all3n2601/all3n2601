@@ -27,6 +27,7 @@ I'm especially interested in **data engineering, analytics engineering, data qua
 - Improving data quality through testing, validation, and idempotent processing
 - Designing PostgreSQL-backed services and optimizing high-volume transactional systems
 - Exploring reliable ways to use LLM operators inside production data pipelines
+- Training, deploying and monitoring ML models: CI/CD to Google Cloud Run, drift and decay checks, and automatic retraining
 
 ---
 
@@ -58,6 +59,14 @@ I'm especially interested in **data engineering, analytics engineering, data qua
 
 ---
 
+## Selected Projects
+
+- **[AgentWatch](https://github.com/all3n2601/AgentWatch)**: a bottleneck profiler for AI agents that tells you whether a slow step was working or waiting, and on which resource (GPU inference, CPU sandbox or retrieval). Team of six for an MLOps course; I trained the production LightGBM attribution model (macro F1 about 0.92 on held-out tasks, against 0.21 for the rule baseline) and built the Cloud Run deployment around it: two model lanes with a pre-traffic check and rollback, a drift monitor that triggers retraining, a weekly decay check and a rule that promotes a model only if it is at least as good as the current one. Also built the live scoring API, enterprise accounts and the admin console.
+- **[SecondOpinion](https://github.com/all3n2601/SecondOpinion)**: a research claim auditor that recomputes each figure in a report from the underlying data and recounts every claim eight reasonable ways to mark it robust or fragile. 1st place, Track 2 at the AI Healthcare Hackathon (team of five). I built the audit engine, the coverage gate and the review interface.
+- **[Deskhand MCP](https://github.com/all3n2601/deskhand-mcp)**: an MCP server that lets a coding agent operate desktop apps and the browser in the background while you keep working, on macOS, Windows and Linux. I maintain and extend this fork of Munim Computer Use, fixing Chrome native-host connection bugs, adding form-fill support and publishing it to npm and the MCP Registry.
+
+---
+
 ## Current Data Engineering Roadmap
 
 I'm strengthening my production data-engineering portfolio through three focused builds:
@@ -86,11 +95,11 @@ I'm also developing a research project on **contract testing for non-determinist
 
 **Cloud, DevOps & Services**
 
-`AWS (S3, EC2, Lambda)` · `Docker` · `GitHub Actions` · `CI/CD` · `FastAPI` · `REST APIs` · `Linux`
+`AWS (S3, EC2, Lambda)` · `Google Cloud Run` · `Docker` · `GitHub Actions` · `CI/CD` · `FastAPI` · `REST APIs` · `Linux`
 
 **AI-Assisted Data Systems**
 
-`Snowflake Cortex` · `Claude API` · `scikit-learn` · `Sentence Transformers` · `Pinecone` · `OCR`
+`Snowflake Cortex` · `Claude API` · `MCP` · `LightGBM` · `MLflow` · `scikit-learn` · `Sentence Transformers` · `Pinecone` · `OCR`
 
 **Currently building with**
 
@@ -103,6 +112,8 @@ I'm also developing a research project on **contract testing for non-determinist
 - ❄️ [SnowPro Core Certified (2026)](https://achieve.snowflake.com/da2c89ec-8b68-41cb-acb8-f2fb97bf82db#acc.kyeTGgK9)
 - 📄 Co-author, *Natural Disaster Management System*, IEEE ICCCSMD 2024
 - 💡 Co-filer, Patent Application No. 202441052914
+- 🏆 1st place (team), AI Healthcare Hackathon, Track 2 (2026)
+- 🏆 3rd place (team), SharkNinja Internal Hackathon (2026)
 - 🏆 Hackathon winner and 2nd-place finisher among 72 teams
 
 ---
