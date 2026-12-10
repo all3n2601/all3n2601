@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Allen Febi 👋</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Data+Engineer;Snowflake+%7C+dbt+%7C+SQL+%7C+Python;SnowPro+Core+Certified;M.S.+CS+%40+Northeastern&center=true&width=600&height=50" alt="Data Engineer, Snowflake, dbt, SQL, Python, SnowPro Core Certified, and Northeastern University graduate student">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+%26+AI+Engineer;Python+%7C+SQL+%7C+FastAPI+%7C+Snowflake;ML+Systems+%26+Data+Platforms;M.S.+CS+%40+Northeastern&center=true&width=600&height=50" alt="Software and AI Engineer, Python, SQL, FastAPI, Snowflake, ML systems and data platforms, Northeastern University graduate student">
 </div>
 
 <p align="center">
@@ -14,11 +14,11 @@
 
 ## About Me
 
-I'm a **data engineer and M.S. Computer Science student at Northeastern University** (graduating Spring 2027). I build reliable data models, transformation workflows, and backend data systems using **SQL, Python, Snowflake, dbt, and PostgreSQL**.
+I'm a **software and AI engineer and M.S. Computer Science student at Northeastern University** (graduating Spring 2027). I build backend services, data platforms and ML systems that run in production, using **Python, SQL, FastAPI, PostgreSQL, Snowflake and dbt**, and I deploy them with CI/CD on AWS and Google Cloud.
 
 Most recently, I worked on AI and data platforms at **SharkNinja**, where I developed Snowflake/dbt models for consumer analytics and worked with enterprise and vendor datasets from **Oracle, Palantir, Kyra, MyTake, and Meltwater**. I also built a Snowflake Cortex thematic-analysis pipeline operating across **256M rows** and caught a deduplication defect that was silently dropping records.
 
-I'm especially interested in **data engineering, analytics engineering, data quality, and AI-adjacent data platforms**. I'm currently seeking **full-time new-grad Data Engineer roles starting Summer 2027**.
+I'm especially interested in **software engineering, forward-deployed and applied AI engineering, ML platforms, and data engineering**. I'm currently seeking **full-time new-grad software, AI and data engineering roles starting Summer 2027**.
 
 ### What I work on
 
@@ -31,7 +31,7 @@ I'm especially interested in **data engineering, analytics engineering, data qua
 
 ---
 
-## Data Engineering Experience
+## Experience
 
 ### Data Analytics & Automation Intern — SharkNinja
 *Snowflake · dbt · SQL · Python · Snowflake Cortex*
@@ -67,9 +67,9 @@ I'm especially interested in **data engineering, analytics engineering, data qua
 
 ---
 
-## Current Data Engineering Roadmap
+## Currently Building
 
-I'm strengthening my production data-engineering portfolio through three focused builds:
+I'm strengthening my production data and ML portfolio through three focused builds:
 
 1. **Batch ELT:** Python → S3 → Snowflake → dbt, orchestrated with Airflow and tested in CI
 2. **Streaming:** Python → Kafka/Redpanda → Snowflake, with deduplication, schema-drift handling, and a dead-letter queue
@@ -129,7 +129,7 @@ I'm also developing a research project on **contract testing for non-determinist
 
 ## Let's Connect
 
-I'm open to conversations about **full-time data engineering and analytics engineering roles starting Summer 2027**, data-platform projects, and research on reliable LLM-powered pipelines.
+I'm open to conversations about **full-time software, AI and data engineering roles starting Summer 2027**, ML and data-platform projects, and research on reliable LLM-powered pipelines.
 
 <p align="center">
   <a href="mailto:mariaantonyalphons.a@northeastern.edu"><strong>mariaantonyalphons.a@northeastern.edu</strong></a>
