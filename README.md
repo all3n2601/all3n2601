@@ -1,8 +1,4 @@
-<h1 align="center">Hi, I'm Allen Febi 👋</h1>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+%26+AI+Engineer;Python+%7C+SQL+%7C+FastAPI+%7C+Snowflake;ML+Systems+%26+Data+Platforms;M.S.+CS+%40+Northeastern&center=true&width=600&height=50" alt="Software and AI Engineer, Python, SQL, FastAPI, Snowflake, ML systems and data platforms, Northeastern University graduate student">
-</div>
+<img src="assets/header.svg" alt="Allen Febi: software and AI engineer. M.S. Computer Science at Northeastern University, graduating Spring 2027." width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/all3n-f3bi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
@@ -10,7 +6,7 @@
   <a href="mailto:mariaantonyalphons.a@northeastern.edu"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## About Me
 
@@ -29,7 +25,7 @@ I'm especially interested in **software engineering, forward-deployed and applie
 - Exploring reliable ways to use LLM operators inside production data pipelines
 - Training, deploying and monitoring ML models: CI/CD to Google Cloud Run, drift and decay checks, and automatic retraining
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Experience
 
@@ -57,7 +53,7 @@ I'm especially interested in **software engineering, forward-deployed and applie
 - Reduced API latency by 35% through query and database optimization.
 - Built offline caching and reconnect handling to preserve order data during intermittent connectivity.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Selected Projects
 
@@ -65,7 +61,9 @@ I'm especially interested in **software engineering, forward-deployed and applie
 - **[SecondOpinion](https://github.com/all3n2601/SecondOpinion)**: a research claim auditor that recomputes each figure in a report from the underlying data and recounts every claim eight reasonable ways to mark it robust or fragile. 1st place, Track 2 at the AI Healthcare Hackathon (team of five). I built the audit engine, the coverage gate and the review interface.
 - **[Deskhand MCP](https://github.com/all3n2601/deskhand-mcp)**: an MCP server that lets a coding agent operate desktop apps and the browser in the background while you keep working, on macOS, Windows and Linux. I maintain and extend this fork of Munim Computer Use, fixing Chrome native-host connection bugs, adding form-fill support and publishing it to npm and the MCP Registry.
 
----
+<img src="assets/agentwatch-flow.svg" alt="How AgentWatch works: an agent step is measured, attributed by a LightGBM model, served on Cloud Run and monitored for drift and decay, with retraining on a breach." width="100%">
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Currently Building
 
@@ -77,9 +75,11 @@ I'm strengthening my production data and ML portfolio through three focused buil
 
 I'm also developing a research project on **contract testing for non-deterministic LLM data transformations**, with planned dbt and Airflow integrations.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Technical Toolbox
+
+<img src="assets/stack.svg" alt="Technologies: Python, SQL, TypeScript, FastAPI, Next.js, PostgreSQL, Snowflake, dbt, Docker, GitHub Actions, Google Cloud Run, AWS, LightGBM, MLflow, Airflow, OpenTelemetry, MCP, Claude API, Rust, Swift" width="100%">
 
 **Data Engineering & Warehousing**
 
@@ -105,7 +105,7 @@ I'm also developing a research project on **contract testing for non-determinist
 
 `Apache Airflow` · `Kafka/Redpanda` · `PySpark` · `MLflow`
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Certification & Recognition
 
@@ -116,7 +116,7 @@ I'm also developing a research project on **contract testing for non-determinist
 - 🏆 3rd place (team), SharkNinja Internal Hackathon (2026)
 - 🏆 Hackathon winner and 2nd-place finisher among 72 teams
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## GitHub Activity
 
@@ -125,7 +125,7 @@ I'm also developing a research project on **contract testing for non-determinist
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=all3n2601&theme=tokyonight" alt="Allen's GitHub contribution streak">
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Let's Connect
 
